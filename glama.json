@@ -1,4 +1,8 @@
 {
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "vhartsev"
+  ],
   "name": "WatchMy.Run Marathon Forecaster",
   "description": "Real-time marathon runner position forecasting, spectator cheer spot arrival windows, on-course sighting pin pace recalibration, and custom GPX/FIT/OSM course search for the 6 World Marathon Majors and any road or trail race worldwide.",
   "license": "MIT",
