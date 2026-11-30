@@ -4,6 +4,7 @@
 [![MCP Server](https://img.shields.io/badge/MCP_Server-Live_24%2F7-10b981?style=flat-square)](https://watchmyrun-mcp.webgears.workers.dev/mcp)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI_3.1-Spec-38bdf8?style=flat-square)](https://watchmyrun-mcp.webgears.workers.dev/openapi.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![web-gears/watchmyrun MCP server](https://glama.ai/mcp/servers/web-gears/watchmyrun/badges/score.svg)](https://glama.ai/mcp/servers/web-gears/watchmyrun)
 
 A geospatial dataset collection, web application, and **Model Context Protocol (MCP)** forecasting engine for the **6 World Marathon Majors** (New York City, Boston, Chicago, London, Berlin, Tokyo) and **any custom running course worldwide** (GPX, Garmin FIT, TCX, GeoJSON, OpenStreetMap, Waymarked Trails, RideWithGPS). Designed to calculate, predict, and project runner live coordinates, pacing splits, and spectator cheer spot arrival windows without requiring the runner to carry a phone.
 
